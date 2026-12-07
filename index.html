@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="We build the mental system for medical robots. Mental Robotics is developing robotic positioning for physician-led laser procedures.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Mental Robotics | The Mental System for Medical Robots</title>
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="./" aria-label="Mental Robotics home">
+        <img src="assets/logo.png" width="200" height="38" alt="Mental Robotics">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+      <nav class="site-navigation" id="site-navigation" aria-label="Main navigation">
+        <a href="#demo">Demo</a>
+        <a href="#technology">Technology</a>
+        <a href="#company">Company</a>
+        <a class="contact-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-picture">
+        <source media="(max-width: 740px)" srcset="assets/hero-tablet-mobile.webp" width="960" height="750">
+        <img src="assets/hero-tablet.webp" width="1600" height="800" fetchpriority="high" alt="Concept visualization of a physician using a tablet to control a robotic arm beside a patient.">
+      </picture>
+      <div class="container hero-copy">
+        <h1 id="hero-title">We build the<br><span>mental system</span><br>for medical robots.</h1>
+        <p>Software designed to help robots assess, act within approved limits, and stop under physician control. We’re starting with laser procedures.</p>
+      </div>
+      <p class="concept-label">Concept visualization</p>
+    </section>
+
+    <section class="demo section" id="demo" aria-labelledby="demo-title">
+      <div class="container demo-grid">
+        <div class="demo-copy">
+          <p class="section-label">MATRIX · First hardware demo</p>
+          <h2 id="demo-title">From simulation to real hardware.</h2>
+          <p>A robotic arm follows planned, non-contact paths near a face phantom. The same MATRIX app runs in simulation and on the physical robot.</p>
+          <a class="demo-link" data-demo-trigger href="https://drive.google.com/file/d/1J8sLvZ6qrmHHKydQo7PGFRgr7Rhp2pyb/view?usp=sharing">
+            Watch the first MATRIX demo <span class="duration">3:23</span>
+          </a>
+        </div>
+        <figure class="demo-media">
+          <a class="demo-image-link" data-demo-trigger href="https://drive.google.com/file/d/1J8sLvZ6qrmHHKydQo7PGFRgr7Rhp2pyb/view?usp=sharing" aria-label="Play the first MATRIX hardware demo">
+            <img src="assets/matrix-demo.webp" width="1920" height="1080" alt="Side-by-side views of the MATRIX simulation and the physical robot tracing a path over a face phantom.">
+          </a>
+          <figcaption>Simulation and physical hardware · Face phantom</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="application section" id="application" aria-labelledby="application-title">
+      <div class="container section-grid">
+        <div>
+          <p class="section-label">First application</p>
+          <h2 id="application-title">Starting with laser procedures.</h2>
+          <p>We’re developing a robotic positioning add-on for existing laser systems. In our initial design, the physician operates the laser while the robot helps hold it in position.</p>
+        </div>
+        <div class="application-list">
+          <p class="list-label">Initial focus</p>
+          <ul>
+            <li>Laser hair removal</li>
+            <li>Laser tattoo removal</li>
+          </ul>
+          <p class="application-status">In development</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="technology section" id="technology" aria-labelledby="technology-title">
+      <div class="container">
+        <div class="section-grid technology-intro">
+          <div>
+            <p class="section-label">Technology</p>
+            <h2 id="technology-title">The physician decides. The robot assists.</h2>
+            <p>We’re developing the Mental System to connect what the robot sees with what the physician approves and what the system allows it to do.</p>
+          </div>
+          <figure class="technology-media">
+            <img src="assets/matrix-paths.webp" width="1920" height="1080" alt="Color-coded motion paths plotted over a measured 3D face phantom in MATRIX." loading="lazy">
+            <figcaption>Planned paths on a measured face phantom in MATRIX.</figcaption>
+          </figure>
+        </div>
+        <dl class="capabilities" aria-label="Mental System design">
+          <div>
+            <dt>Visual assessment</dt>
+            <dd>Use imaging to help identify the area and propose a plan.</dd>
+          </div>
+          <div>
+            <dt>Physician approval</dt>
+            <dd>Give the physician control to review, approve, and stop a plan.</dd>
+          </div>
+          <div>
+            <dt>Independent safety checks</dt>
+            <dd>Check operating limits through a safety gate independent of the AI model.</dd>
+          </div>
+          <div>
+            <dt>Intervention logging</dt>
+            <dd>Record when the physician adjusts or stops the planned action.</dd>
+          </div>
+        </dl>
+        <div class="platform-note">
+          <p class="list-label">Robotics platform</p>
+          <p><strong>MATRIX</strong> is the robotics operating system behind the hardware demo. It connects simulation, path verification, and execution on the physical robot.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="company section" id="company" aria-labelledby="company-title">
+      <div class="container section-grid">
+        <div>
+          <p class="section-label">Company</p>
+          <h2 id="company-title">Clinical judgment meets robotics.</h2>
+          <p>Mental Robotics brings together clinical practice and AI engineering to build robots that support physicians during procedures.</p>
+        </div>
+        <dl class="team-list">
+          <div>
+            <dt>Founder · Physician-Scientist</dt>
+            <dd>Neurosurgery and clinical research inform how the system fits into a physician’s workflow.</dd>
+          </div>
+          <div>
+            <dt>CTO · AI Engineering</dt>
+            <dd>Experience building AI products and engineering teams drives the robotics and software platform.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container section-grid">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Work with us.</h2>
+        </div>
+        <div class="contact-copy">
+          <p>We welcome conversations with clinicians, robotics partners, and investors building the future of physician-led care.</p>
+          <a class="contact-email" href="mailto:admin@mental-robotics.com">admin@mental-robotics.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo-link" href="./" aria-label="Mental Robotics home">
+        <img src="assets/logo.png" width="200" height="38" alt="Mental Robotics" loading="lazy">
+      </a>
+      <p>© Mental Robotics</p>
+    </div>
+  </footer>
+
+  <dialog class="demo-dialog" id="demo-player" aria-labelledby="player-title">
+    <div class="dialog-header">
+      <h2 id="player-title">First MATRIX hardware demo</h2>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </div>
+    <video controls playsinline preload="none" poster="assets/matrix-demo.webp" data-source="assets/matrix-demo.mp4" aria-label="First MATRIX hardware demonstration">
+      <track kind="captions" src="assets/matrix-demo.en.vtt" srclang="en" label="English">
+    </video>
+    <p class="video-error" hidden>The video couldn’t load here. You can watch the original on Google Drive.</p>
+    <a class="original-video" href="https://drive.google.com/file/d/1J8sLvZ6qrmHHKydQo7PGFRgr7Rhp2pyb/view?usp=sharing" target="_blank" rel="noopener noreferrer">Open the original on Google Drive</a>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,158 @@
+WEBVTT
+
+00:00:00.140 --> 00:00:03.900
+This is MATRIX, a robot app
+verified in simulation.
+
+00:00:04.480 --> 00:00:07.120
+The same app now running on a real robot.
+
+00:00:08.560 --> 00:00:12.320
+The task: hold a pen 100 mm
+from a mannequin’s face
+
+00:00:12.320 --> 00:00:14.400
+and follow its curved surface.
+
+00:00:14.900 --> 00:00:17.620
+Five paths, each one continuous motion,
+
+00:00:17.800 --> 00:00:21.000
+while avoiding the face
+and the second arm right beside it.
+
+00:00:22.020 --> 00:00:23.850
+MATRIX connects four steps.
+
+00:00:23.950 --> 00:00:27.950
+A 16-second phone video
+becomes a 3D model of the face,
+
+00:00:28.140 --> 00:00:30.950
+registered to the robot
+by the cell’s stereo camera,
+
+00:00:31.140 --> 00:00:33.850
+with a median error of 2.2 mm.
+
+00:00:34.200 --> 00:00:37.000
+Paths are generated
+along the surface normals.
+
+00:00:37.320 --> 00:00:39.600
+The app is certified
+in physics simulation.
+
+00:00:40.150 --> 00:00:42.640
+Then the same app runs on the real robot.
+
+00:00:43.040 --> 00:00:44.600
+Only the run mode changes.
+
+00:00:45.800 --> 00:00:48.460
+Here are the five paths
+on the measured face.
+
+00:00:48.960 --> 00:00:53.060
+The thin lines show the pen tip
+100 mm above the skin.
+
+00:00:53.100 --> 00:00:57.980
+Each path is a single timed trajectory,
+with no stops at waypoints.
+
+00:00:58.900 --> 00:01:03.000
+Path 1 runs up the midline, from the chin
+over the nose to the forehead.
+
+00:01:03.360 --> 00:01:07.620
+Simulation on the left, the real robot
+on the right, at real-time speed.
+
+00:01:07.980 --> 00:01:10.250
+Planned: 20.2 seconds.
+
+00:01:10.460 --> 00:01:13.000
+The real robot: 20.7.
+
+00:01:13.100 --> 00:01:15.400
+Closest distance from pen to face:
+
+00:01:15.540 --> 00:01:21.100
+79.8 mm in simulation,
+79.9 on the real robot.
+
+00:01:29.750 --> 00:01:32.560
+Path 2 crosses the forehead
+from left to right.
+
+00:01:32.900 --> 00:01:36.300
+Simulation and reality agree
+to within half a millimeter.
+
+00:01:52.050 --> 00:01:53.650
+Path 3 is the hardest.
+
+00:01:54.080 --> 00:01:58.120
+Across the cheekbones and over the nose,
+where the face curves most sharply.
+
+00:01:58.740 --> 00:02:03.280
+Still one continuous motion within
+the real robot’s stricter jerk limits.
+
+00:02:18.500 --> 00:02:21.900
+Path 4 traces a 15 mm circle
+over the cheek.
+
+00:02:22.400 --> 00:02:24.850
+The motion never stops,
+which is what processes
+
+00:02:24.850 --> 00:02:28.720
+like laser treatment, coating,
+or inspection need.
+
+00:02:41.950 --> 00:02:44.950
+All five paths completed on the real robot.
+
+00:02:45.270 --> 00:02:48.950
+Simulation and reality matched
+within 0.8 mm,
+
+00:02:49.100 --> 00:02:51.390
+with zero stops mid-path.
+
+00:02:52.550 --> 00:02:54.000
+What MATRIX delivers:
+
+00:02:54.430 --> 00:02:57.080
+One app for simulation and the real robot.
+
+00:02:57.390 --> 00:02:59.870
+Every motion certified before it moves.
+
+00:03:00.290 --> 00:03:01.850
+Continuous trajectories.
+
+00:03:01.950 --> 00:03:03.780
+A digital twin you can trust.
+
+00:03:04.010 --> 00:03:09.220
+And a safety gate that only lets
+simulation-verified paths run on real hardware.
+
+00:03:10.170 --> 00:03:12.510
+Measure it. Prove it in simulation.
+
+00:03:13.130 --> 00:03:14.630
+Run it on the real robot.
+
+00:03:15.210 --> 00:03:18.050
+Next: closer 60 mm paths,
+
+00:03:18.230 --> 00:03:20.530
+automatic part localization from cameras,
+
+00:03:20.630 --> 00:03:22.030
+and a real laser tool.
