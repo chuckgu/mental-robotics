@@ -169,13 +169,22 @@ h1 span { color: var(--blue); }
 figcaption { margin-top: 11px; color: var(--muted); font-size: 12px; line-height: 1.4; }
 .demo-media figcaption { color: #b5c3d3; }
 
-.application .section-grid, .company .section-grid { align-items: center; }
+.company .section-grid { align-items: center; }
+.application .section-grid {
+  grid-template-areas: 'intro media' 'list media';
+  row-gap: 30px;
+}
+
+.application-intro { grid-area: intro; align-self: end; }
+.application-media { grid-area: media; align-self: center; }
+.application-media img { width: 100%; height: auto; }
+.application-list { grid-area: list; max-width: 440px; }
 .application-list .list-label { margin-bottom: 9px; }
 .application-list ul { margin: 0; padding: 0; list-style: none; }
 .application-list li {
-  padding-block: 18px;
+  padding-block: 12px;
   border-top: 1px solid var(--rule);
-  font-size: clamp(22px, 2.25vw, 32px);
+  font-size: clamp(20px, 1.75vw, 26px);
   font-weight: 600;
   letter-spacing: -.035em;
 }
@@ -296,6 +305,7 @@ html:has(.demo-dialog[open]) { overflow: hidden; }
   .concept-label { right: 12px; bottom: 12px; }
   .section { padding-block: 53px; }
   .section-grid, .demo-grid { grid-template-columns: 1fr; gap: 31px; }
+  .application .section-grid { grid-template-areas: 'intro' 'media' 'list'; }
   .section h2 { margin-bottom: 16px; }
   .demo h2 { text-wrap: balance; }
   .contact h2 { margin-bottom: 0; }
