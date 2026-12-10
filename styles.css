@@ -92,7 +92,7 @@ h1 {
 }
 
 h1 span { color: var(--blue); }
-.hero-copy p { max-width: min(420px, 42vw); color: #313639; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.55; }
+.hero-copy p { max-width: min(420px, 30vw); color: #313639; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.55; }
 
 .concept-label {
   position: absolute;
